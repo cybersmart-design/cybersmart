@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberSmart | Cybersecurity Awareness</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GLOBAL */
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #001122 50%, #000000 100%);
+    color: #f0f0f0;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(0, 10, 20, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 2px solid #00ff00;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 20px;
+}
+
+nav a {
+    color: #00ff00;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav a:hover {
+    color: #00ffff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+/* HERO */
+header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle at center, rgba(0, 255, 0, 0.1) 0%, transparent 70%);
+}
+
+header h1 {
+    font-size: clamp(3rem, 7vw, 5rem);
+    color: #00ff00;
+    margin-bottom: 25px;
+    text-shadow: 0 0 30px rgba(0, 255, 0, 0.8), 0 0 60px rgba(0, 255, 0, 0.4);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 30px rgba(0, 255, 0, 0.8); }
+    to { text-shadow: 0 0 30px rgba(0, 255, 0, 0.8), 0 0 60px rgba(0, 255, 0, 0.4), 0 0 90px rgba(0, 255, 0, 0.2); }
+}
+
+header p {
+    max-width: 900px;
+    font-size: 1.3rem;
+    opacity: 0.9;
+    color: #cccccc;
+}
+
+/* MAIN CONTENT */
+main {
+    padding-bottom: 40px;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 50px 40px;
+    background: rgba(10, 20, 30, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 2px solid rgba(0, 255, 0, 0.3);
+    box-shadow: 0 0 50px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 60px rgba(0, 255, 0, 0.3), inset 0 0 30px rgba(0, 255, 0, 0.15);
+}
+
+section h2 {
+    font-size: 2.5rem;
+    color: #00ff00;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px rgba(0, 255, 0, 0.6);
+}
+
+section p {
+    font-size: 1.15rem;
+    opacity: 0.9;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+section ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+section li {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+section li::before {
+    content: "▶";
+    color: #00ff00;
+    position: absolute;
+    left: -20px;
+    font-size: 1.2rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 1rem;
+    opacity: 0.7;
+    background: rgba(0, 0, 0, 0.8);
+    border-top: 1px solid rgba(0, 255, 0, 0.3);
+    color: #cccccc;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    section {
+        margin: 50px 15px;
+        padding: 40px 25px;
+    }
+
+    header h1 {
+        font-size: clamp(2.5rem, 8vw, 4rem);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#risks">Cybersecurity Risks</a></li>
+        <li><a href="#tips">Cyber Tips</a></li>
+        <li><a href="#challenge">Cyber Challenge</a></li>
+        <li><a href="#about">About Us</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <h1>Protect Yourself Online: Mastering Cybersecurity in a Digital World</h1>
+    <p>Welcome to CyberSmart – Your Gateway to Secure Digital Living</p>
+</header>
+
+<main>
+
+<section>
+    <p>
+        In an era where digital connections power our daily lives—from seamless online transactions and social interactions to remote collaboration and smart devices—cybersecurity has become essential. At CyberSmart, we bridge the gap between technology and safety, empowering you to thrive in the digital realm without fear.
+    </p>
+    <p>
+        Our platform isn't just about technical jargon; it's about building awareness, fostering habits, and equipping you with the knowledge to safeguard your data, identity, and privacy. Whether you're a student, professional, or casual user, CyberSmart is your ally in navigating the cyber landscape.
+    </p>
+    <p>
+        Explore our sections below to dive deeper into cybersecurity fundamentals, practical tips, and interactive challenges designed to sharpen your defenses.
+    </p>
+</section>
+
+<section id="risks">
+    <h2>What is Cybersecurity?</h2>
+    <p>
+        Cybersecurity encompasses the strategies, technologies, and practices used to protect digital systems, networks, and data from unauthorized access, cyberattacks, and damage. It's not just for experts—every internet user plays a role in maintaining a secure online environment.
+    </p>
+    <p>
+        Common threats include malware, phishing, ransomware, and data breaches. Understanding these helps you recognize vulnerabilities and take proactive steps to mitigate risks.
+    </p>
+    <ul>
+        <li><strong>Malware:</strong> Harmful software that can steal data or disrupt systems.</li>
+        <li><strong>Phishing:</strong> Deceptive attempts to obtain sensitive information via fake emails or sites.</li>
+        <li><strong>Ransomware:</strong> Attacks that encrypt your files and demand payment for access.</li>
+        <li><strong>Data Breaches:</strong> Unauthorized exposure of personal information from hacked databases.</li>
+    </ul>
+</section>
+
+<section id="tips">
+    <h2>Why Cybersecurity Matters</h2>
+    <p>
+        In 2023 alone, cybercrimes cost the global economy billions, affecting individuals through identity theft, financial losses, and privacy invasions. By adopting safe practices, you not only protect yourself but also contribute to a safer internet for everyone.
+    </p>
+    <p>
+        Key benefits of strong cybersecurity habits:
+    </p>
+    <ul>
+        <li>Prevent financial fraud and unauthorized transactions.</li>
+        <li>Safeguard personal data like emails, passwords, and banking details.</li>
+        <li>Maintain privacy in an age of surveillance and data collection.</li>
+        <li>Build trust in digital interactions, from e-commerce to remote work.</li>
+    </ul>
+    <p>
+        Start small: Use strong passwords, enable two-factor authentication, and stay updated on software patches.
+    </p>
+</section>
+
+<section id="challenge">
+    <h2>Cyber Challenge</h2>
+    <p>
+        Test your cybersecurity knowledge with our interactive challenges! These simulations mimic real-world scenarios to help you identify threats and practice responses.
+    </p>
+    <p>
+        Examples of challenges:
+    </p>
+    <ul>
+        <li>Spot phishing emails and avoid clicking malicious links.</li>
+        <li>Create secure passwords and manage them effectively.</li>
+        <li>Recognize social engineering tactics used by attackers.</li>
+        <li>Simulate responding to a ransomware incident.</li>
+    </ul>
+    <p>
+        Completing these builds resilience and turns awareness into action. Stay tuned for more updates!
+    </p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        CyberSmart is a passion-driven initiative by students and tech enthusiasts committed to promoting cybersecurity education. Born from a desire to demystify digital threats, our project combines creativity, research, and community engagement to make learning accessible and fun.
+    </p>
+    <p>
+        We believe that knowledge is the best defense. Through this site, we aim to inspire responsible online behavior, one user at a time. If you're interested in contributing or learning more, reach out—we'd love to connect!
+    </p>
+</section>
+
+</main>
+
+<footer>
+    © 2026 • CyberSmart • Empowering Secure Digital Futures
+</footer>
+
+</body>
+</html>
